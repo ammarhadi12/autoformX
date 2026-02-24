@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoFormX – BMK Bulk</title>
+  <link rel="stylesheet" href="mainpage.css">
+</head>
+
+<body>
+
+<header class="app-header">
+  <h1>AutoFormX – BMK Bulk Autofill</h1>
+</header>
+
+<div class="upload-section">
+  <input type="file" id="excelFile" accept=".xlsx,.xls">
+  <button id="uploadBtn">Upload & Filter</button>
+</div>
+
+<div class="top-bar">
+  <input
+    type="text"
+    id="searchInput"
+    class="search-input"
+    placeholder="Search by Nama Pengguna or No Akaun">
+</div>
+
+<div class="table-wrapper">
+  <table id="bmkTable">
+    <thead>
+      <tr>
+        <th>Select</th>
+        <th>No</th>
+        <th>Nama Pengguna</th>
+        <th>Jenis Akaun</th>
+        <th>No Akaun</th>
+        <th>Jumlah Tuntutan (RM)</th>
+        <th>Tempoh Tunggakan</th>
+        <th>Tarikh Bil</th>
+        <th>Stesen</th>
+        <th>Pegawai 1</th>
+        <th>Pegawai 2</th>
+        <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th>
+        <th>6</th><th>7</th><th>8</th><th>9</th><th>10</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</div>
+
+<button id="nextBtn" class="btn-primary">Next</button>
+
+<a id="historyLink"
+   href="../admin/admin.html"
+   style="display:none;margin-left:15px;color:#0b3c8a;font-weight:600;">
+  View BMK History (Admin)
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script type="module" src="mainpage.js"></script>
+
+</body>
+</html>

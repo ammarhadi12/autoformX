@@ -1,0 +1,154 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   HEADER (Same as Generate PDF Page)
+========================= */
+.app-header {
+  background: #0a3d91;
+  color: white;
+  padding: 18px 32px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.container {
+  padding: 24px 32px;
+}
+
+/* =========================
+   UPLOAD SECTION
+========================= */
+.upload-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.upload-section input[type="file"] {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: white;
+}
+
+/* =========================
+   FILTER BAR (Same as Page 3)
+========================= */
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-input {
+  width: 280px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* =========================
+   TABLE WRAPPER
+========================= */
+.table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+}
+
+/* =========================
+   TABLE (BMK STYLE)
+========================= */
+table {
+  width: 100%;
+  min-width: 1500px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* Table Header */
+thead {
+  background: #1f3c88;
+  color: white;
+}
+
+th {
+  padding: 10px 8px;
+  border: 1px solid #1b3370;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Table Body */
+td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: center;
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+input[type="checkbox"] {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-primary {
+  background: #1f3c88;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary:hover {
+  background: #162d66;
+}
+
+.btn-primary:disabled {
+  background: #9aa6c5;
+  cursor: not-allowed;
+}
+
+/* =========================
+   NEXT BUTTON
+========================= */
+#nextBtn {
+  float: right;
+}

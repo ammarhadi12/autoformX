@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoFormX | Login</title>
+  <link rel="stylesheet" href="login.css">
+
+  <!-- Google Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<div class="login-container">
+  <div class="login-card">
+    <h1 class="logo">AutoFormX</h1>
+    <p class="subtitle">Automated Case Form System</p>
+
+    <form id="loginForm">
+      <input type="email" id="email" placeholder="Email address" required>
+
+      <div class="password-wrapper">
+        <input type="password" id="password" placeholder="Password" required>
+        <span class="material-icons toggle" id="togglePassword">visibility</span>
+      </div>
+
+      <button type="submit" class="btn primary">
+        <span id="loginText">Login</span>
+        <span class="loader" id="loginLoader"></span>
+      </button>
+    </form>
+
+    <button id="forgotPassword" class="link-btn">Forgot password?</button>
+    <button id="createAccount" class="btn secondary">Create New Account</button>
+
+    <div class="divider">OR</div>
+
+    <button id="googleLogin" class="btn google">
+      <img src="https://developers.google.com/identity/images/g-logo.png" />
+      Continue with Google
+    </button>
+
+    <p id="errorMsg" class="error"></p>
+  </div>
+</div>
+
+<!-- ORDER PENTING -->
+<script type="module" src="../firebase.js"></script>
+<script type="module" src="login.js"></script>
+
+</body>
+</html>

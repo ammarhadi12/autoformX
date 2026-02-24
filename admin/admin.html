@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BMK Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="header">
+      <h1>BMK Admin Panel</h1>
+
+      <div class="actions">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search nama / akaun"
+        >
+
+        <button
+          id="logoutBtn"
+          class="logout"
+        >
+          Logout
+        </button>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>No Akaun</th>
+          <th>Jumlah</th>
+          <th>Stesen</th>
+          <th>Tarikh</th>
+          <th>Downloaded By</th>
+        </tr>
+      </thead>
+
+      <tbody id="tableBody">
+        <!-- Data auto inject by admin.js -->
+      </tbody>
+    </table>
+
+  </div>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
